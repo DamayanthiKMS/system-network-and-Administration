@@ -1,0 +1,33 @@
+dcs-user@dcs-user:~$ date
+Wed Dec 17 02:58:35 PM GMT 2025
+-----------------------------------------------------
+dcs-user@dcs-user:~$ whoami
+dcs-user
+-----------------------------------------------------
+dcs-user@dcs-user:~$ uname
+Linux
+-----------------------------------------------------
+dcs-user@dcs-user:~$ ls
+Desktop  Documents  Downloads  Music  Pictures  Public  snap  Templates  Videos
+-----------------------------------------------------
+cs-user@dcs-user:~$ cat>hello.txt
+Hello world!
+There is text file.
+dcs-user@dcs-user:~$ ls
+Desktop    Downloads  Music     Public  Templates
+Documents  hello.txt  Pictures  snap    Videos
+----------------------------------------------------
+dcs-user@dcs-user:~$ cat hello.txt
+Hello world!
+There is text file.
+----------------------------------------------------
+dcs-user@dcs-user:~$ cat hello.txt
+Hello world!
+There is text file.
+-----------------------------------------------------
+dcs-user@dcs-user:~$ cat > secret-of-the-universe
+-----------------------------------------------------
+dcs-user@dcs-user:~$ cat secret-of-the-universe
+ls
+
+
